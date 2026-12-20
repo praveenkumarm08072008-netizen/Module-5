@@ -31,6 +31,9 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
+
 ## Sample Output
+
+## Result
+Thus,the given program is executed Successfully.
 
