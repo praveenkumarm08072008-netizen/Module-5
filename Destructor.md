@@ -21,9 +21,9 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
 
 ## 🧪 Output
 
 ## Result
+Thus,the given program is executed Successfully.
 
